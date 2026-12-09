@@ -13,13 +13,13 @@ A modern twist on the classic pictionary game, powered by local AI. Player draw 
 ## 📦 Installation
 
 ### Prerequisites
-- [Node.js v18+](https://nodejs.org/en)
+- [Node.js 22.12+ (22.x) or 24+](https://nodejs.org/en)
 - [Ollama](https://ollama.com/)
 
 1. **Clone Repository**
 
 ```bash
-git clone https://github.com/snirye/PicionaryAI.git
+git clone https://github.com/snirye/PictionaryAI.git
 ```
 
 2. **Install ollama vision model**

@@ -62,7 +62,7 @@ const DrawingCanvas = ({ onDrawingUpdate }) => {
     };
 
     const handleMouseUp = () => {
-      const drawingData = canvas.toDataURL('png');
+      const drawingData = canvas.toDataURL({ format: 'png' });
       onDrawingUpdate(drawingData);
     };
 
